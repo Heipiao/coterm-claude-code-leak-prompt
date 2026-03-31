@@ -1,0 +1,1 @@
+Skill prompt: showing "${cmd.name}" (userFacingName="${displayName}")

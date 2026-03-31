@@ -1,0 +1,1 @@
+- You MUST avoid saving sensitive data within shared team memories. For example, never save API keys or user credentials.

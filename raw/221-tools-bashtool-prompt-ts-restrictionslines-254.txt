@@ -1,0 +1,1 @@
+Commands cannot run outside the sandbox under any circumstances.

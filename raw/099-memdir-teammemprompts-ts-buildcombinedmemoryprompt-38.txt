@@ -1,0 +1,1 @@
+- Organize memory semantically by topic, not chronologically

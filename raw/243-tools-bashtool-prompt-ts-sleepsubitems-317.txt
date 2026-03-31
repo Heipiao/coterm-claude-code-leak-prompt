@@ -1,0 +1,1 @@
+If your command is long running and you would like to be notified when it finishes — use `run_in_background`. No sleep needed.

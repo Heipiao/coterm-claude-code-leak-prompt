@@ -1,0 +1,1 @@
+Tool calls will be rejected and you will fail the task.

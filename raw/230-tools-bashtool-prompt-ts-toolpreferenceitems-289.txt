@@ -1,0 +1,1 @@
+Write files: Use ${FILE_WRITE_TOOL_NAME} (NOT echo >/cat <<EOF)

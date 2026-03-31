@@ -1,0 +1,3 @@
+## Model
+- model - Override the default model. Available options:
+${lines.join('\n')}

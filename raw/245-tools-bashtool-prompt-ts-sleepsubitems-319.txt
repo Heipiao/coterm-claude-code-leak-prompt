@@ -1,0 +1,1 @@
+If waiting for a background task you started with `run_in_background`, you will be notified when it completes — do not poll.

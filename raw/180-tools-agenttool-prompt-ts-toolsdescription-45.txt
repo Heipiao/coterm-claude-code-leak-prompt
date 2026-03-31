@@ -1,0 +1,1 @@
+- ${agent.agentType}: ${agent.whenToUse} (Tools: ${toolsDescription})

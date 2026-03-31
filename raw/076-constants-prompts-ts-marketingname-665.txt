@@ -1,0 +1,1 @@
+You are powered by the model named ${marketingName}. The exact model ID is ${modelId}.

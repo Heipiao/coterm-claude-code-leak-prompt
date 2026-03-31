@@ -1,0 +1,2 @@
+\n| \`"uds:/path/to.sock"\` | Local Claude session's socket (same machine; use \`ListPeers\`) |
+| \`"bridge:session_..."\` | Remote Control peer session (cross-machine; use \`ListPeers\`) |

@@ -1,0 +1,8 @@
+Web page content:
+---
+${markdownContent}
+---
+
+${prompt}
+
+${guidelines}

@@ -1,0 +1,1 @@
+\n\nRecent messages are preserved verbatim.

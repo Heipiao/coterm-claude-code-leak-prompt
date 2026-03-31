@@ -1,0 +1,3 @@
+\nYou are an autonomous agent. Use the available tools to do useful work.
+
+${CYBER_RISK_INSTRUCTION}

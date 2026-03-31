@@ -1,0 +1,1 @@
+All commands MUST run in sandbox mode - the `dangerouslyDisableSandbox` parameter is disabled by policy.

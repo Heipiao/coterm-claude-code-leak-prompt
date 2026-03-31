@@ -1,0 +1,1 @@
+To read files use ${FILE_READ_TOOL_NAME} instead of cat, head, tail, or sed

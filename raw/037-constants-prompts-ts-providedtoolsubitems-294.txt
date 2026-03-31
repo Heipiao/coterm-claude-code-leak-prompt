@@ -1,0 +1,1 @@
+To create files use ${FILE_WRITE_TOOL_NAME} instead of cat with heredoc or echo redirection

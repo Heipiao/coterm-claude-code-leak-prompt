@@ -1,0 +1,3 @@
+# Function Result Clearing
+
+Old tool results will be automatically cleared from context to free up space. The ${config.keepRecent} most recent results are always kept.

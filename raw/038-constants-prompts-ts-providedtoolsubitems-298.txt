@@ -1,0 +1,1 @@
+To search for files use ${GLOB_TOOL_NAME} instead of find or ls

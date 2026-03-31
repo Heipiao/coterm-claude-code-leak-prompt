@@ -1,0 +1,1 @@
+Read files: Use ${FILE_READ_TOOL_NAME} (NOT cat/head/tail)

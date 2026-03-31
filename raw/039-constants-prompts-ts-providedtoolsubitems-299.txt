@@ -1,0 +1,1 @@
+To search the content of files, use ${GREP_TOOL_NAME} instead of grep or rg
