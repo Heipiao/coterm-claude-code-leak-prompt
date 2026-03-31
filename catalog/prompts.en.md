@@ -1,7 +1,7 @@
 # Claude Code Prompt Catalog (English Index)
 
 This index lists prompt-related text extracted from the current `claude-code-sourcemap` source tree.
-Explanatory metadata is in English here, while raw prompt text remains English-only in `raw/`.
+Explanatory metadata is localized for this catalog, while raw prompt text remains English-only in `raw/`.
 
 Total entries: 360
 
